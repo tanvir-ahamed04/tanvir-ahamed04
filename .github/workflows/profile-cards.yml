@@ -1,0 +1,44 @@
+name: Build profile cards
+
+on:
+  push:
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - '!profile/data/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'profile/render.mjs'
+      - 'profile/fetch.mjs'
+      - '.github/workflows/profile-cards.yml'
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install --no-audit --no-fund
+      - name: Fetch GitHub data
+        run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm run render
+      - name: Commit updated cards
+        run: |
+          if [[ -n "$(git status --porcelain README.md profile/cards/ package-lock.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md profile/cards/ package-lock.json
+            git commit -m "chore: refresh animated profile cards"
+            git push
+          fi

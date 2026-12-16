@@ -1,0 +1,101 @@
+{
+  "githubUsername": "tanvir-ahamed04",
+  "name": "Tanvir",
+  "fullName": "Tanvir Ahamed Alif",
+  "role": "AI/ML Developer \u00b7 Full Stack & Mobile App Developer",
+  "location": "Bangladesh",
+  "photo": "profile/photo.jpeg",
+  "about": [
+    {
+      "message": "Building practical AI, computer-vision and software projects",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Learning deeper computer vision, deep learning and intelligent systems",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Shipped an industrial surface-defect detector with RetinaNet and PyTorch",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "Started my Computer Science and Technology degree at Nanjing Tech University",
+      "date": "Sep 2022"
+    }
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "OpenCV",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "Flutter",
+    "Dart",
+    "C++",
+    "Java",
+    "MySQL",
+    "MongoDB",
+    "Flask",
+    "Git",
+    "NumPy",
+    "Pandas"
+  ],
+  "projects": [
+    {
+      "name": "Industrial Surface Defect Detection",
+      "repo": "Industrial-Surface-Defect-Detection-Deep-Learning",
+      "url": "https://github.com/tanvir-ahamed04/Industrial-Surface-Defect-Detection-Deep-Learning",
+      "description": "RetinaNet and Focal Loss based steel-defect detection on NEU-DET, with a real-time visualization GUI.",
+      "language": "Python",
+      "tags": [
+        "Computer Vision",
+        "PyTorch",
+        "RetinaNet"
+      ]
+    },
+    {
+      "name": "Image Captioning",
+      "repo": "Image-Captioning",
+      "url": "https://github.com/tanvir-ahamed04/Image-Captioning",
+      "description": "Generates image captions with CNN and RNN models, including preprocessing and model training.",
+      "language": "Python",
+      "tags": [
+        "Deep Learning",
+        "CNN",
+        "RNN"
+      ]
+    },
+    {
+      "name": "Real-Time Emotion Detection",
+      "repo": "Real-Time-Emotion-Detection",
+      "url": "https://github.com/tanvir-ahamed04/Real-Time-Emotion-Detection",
+      "description": "Recognizes facial emotions in real time through webcam integration and machine-learning models.",
+      "language": "Python",
+      "tags": [
+        "AI",
+        "Computer Vision",
+        "Webcam"
+      ]
+    },
+    {
+      "name": "WiFi Packet Sniffer",
+      "repo": "wifi-packet-sniffer",
+      "url": "https://github.com/tanvir-ahamed04/wifi-packet-sniffer",
+      "description": "Captures and inspects network packets in real time with GUI visualization and protocol filtering.",
+      "language": "Python",
+      "tags": [
+        "Networking",
+        "Python",
+        "Packet Analysis"
+      ]
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/tanvir-ahamed04",
+    "LinkedIn": "",
+    "Email": "mailto:tanvir.ahamed@outlook.com"
+  },
+  "accent": "#E1141A"
+}

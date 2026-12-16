@@ -1,0 +1,18 @@
+{
+  "name": "tanvir-github-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.6",
+    "sharp": "0.34.1",
+    "simple-icons": "15.15.0",
+    "subset-font": "2.3.0"
+  }
+}
